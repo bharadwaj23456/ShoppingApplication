@@ -1,31 +1,53 @@
-# Shopping Application – UIKit
+# Shopping Application — iOS
 
-An iOS shopping application demonstrating UIKit development and network-driven image loading.
+An iOS shopping sample demonstrating a product catalogue, product details, account and order screens, plus remote image loading and caching.
 
-## Overview
+## Features
 
-This project includes a networking layer and image-caching implementation to support loading remote resources efficiently.
+- Browse a product list.
+- Open product details.
+- Display account and order-related screens.
+- Use sample product data for development.
+- Load remote product images through a reusable image component.
+- Cache image data using `NSCache`.
 
-## Technical Highlights
+## Built With
 
 - Swift
-- UIKit
-- URLSession
+- SwiftUI-based screen composition
+- URLSession networking
 - NSCache
-- NetworkManager
-- Remote image loading and caching
+- Reusable view and view-model components
 
-## Engineering Areas
+## Project Structure
 
-- Network request handling.
-- Image caching.
-- Separation of networking responsibilities.
-- Reusable networking components.
+```text
+ShoppingApplication/
+├── Account/        # Account screen and view model
+├── Model/          # User, order and sample product data
+├── Managers/       # Network manager
+├── RemoteImage/    # Remote image view
+└── SCREENS/        # Product list, product detail and tabs
+```
 
-## Project
+## Run Locally
 
-[View source code](https://github.com/bharadwaj23456/ShoppingApplication)
+1. Clone this repository.
+2. Open `ShoppingApplication.xcodeproj` in Xcode.
+3. Select the app scheme and an available iOS simulator.
+4. Build and run.
 
-## About
+## Engineering Follow-ups
 
-A practical iOS project demonstrating UIKit, networking and image-caching concepts.
+- Consider async/await APIs and request cancellation.
+- Make network and image-loading failures visible in the UI.
+- Add tests for product data, view-model behaviour and cache handling.
+- Keep sample data clearly separated from production service data.
+
+## Screenshots
+
+Screenshots are not included yet. Add captures from a real simulator run here when available.
+
+## Repository
+
+[Browse the source code](https://github.com/bharadwaj23456/ShoppingApplication)
